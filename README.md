@@ -40,7 +40,7 @@ OrderlinkBD is a SaaS for Facebook and social-commerce sellers in Bangladesh. Se
 
 - **No-code landing pages** — 8 templates, product photos, reviews, discount pricing
 - **Order auto-sync** — every order goes to the seller's Google Sheet (a separate tab per day)
-- **Order tracking** — customers check their order status with an order code
+- **Order tracking** — customers check their order status with an order code at [track.orderlinkbd.xyz](https://track.orderlinkbd.xyz)
 - **Courier booking** — Steadfast, Pathao and RedX, right from the dashboard (paid plans)
 - **Fraud check** — flags suspicious orders before dispatch
 - **Subscriptions** — monthly plans from ৳99, paid via bKash / Nagad / Upay
