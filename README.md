@@ -1,6 +1,6 @@
 # OrderlinkBD
 
-> **Showcase-only repo:** this repository contains only this README and screenshots (`homepage.png`, `landing-mobile.png`) — no source code. The source code is private.
+> **Showcase-only repo:** this repository contains only this README and screenshots (`homepage.png`, `landing-mobile-v2.png`) — no source code. The source code is private.
 
 ![React](https://img.shields.io/badge/React-18-blue?logo=react)
 ![Vite](https://img.shields.io/badge/Vite-5-646CFF?logo=vite)
@@ -30,7 +30,7 @@ There is nothing to run from this repo — see the live site above.
 
 ### 📱 Product Landing Page
 
-![Landing Page](landing-mobile.png)
+![Landing Page](landing-mobile-v2.png)
 
 ---
 
